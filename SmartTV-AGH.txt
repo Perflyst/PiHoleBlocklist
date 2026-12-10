@@ -144,9 +144,10 @@
 !||www.samsungotn.net^ # Required for software update
 
 ! Roku
-||logs.roku.com^
 ||display.ravm.tv^
+||logs.roku.com^
 ||ravm.tv^
+||osm-ads.delivery.roku.com^ # https://github.com/Perflyst/PiHoleBlocklist/issues/166
 
 ! Vizio
 ! Required for Vizio smart tv features
