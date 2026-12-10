@@ -485,14 +485,15 @@ tvx.adgrx.com
 #ns11.whois.co.kr # Prevents Series 7 TVs from opening YouTube
 
 # Roku
-scribe.logs.roku.com
-midland.logs.roku.com
 austin.logs.roku.com
 cooper.logs.roku.com
 liberty.logs.roku.com
 display.ravm.tv
-ravm.tv
+midland.logs.roku.com
 mobile.logs.roku.com
+osm-ads.delivery.roku.com # https://github.com/Perflyst/PiHoleBlocklist/issues/166 
+ravm.tv
+scribe.logs.roku.com
 
 # Vizio
 # Required for Vizio smart tv features
