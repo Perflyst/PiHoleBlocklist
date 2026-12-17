@@ -425,7 +425,6 @@ oempprd.samsungcloudsolution.com
 oempprd.samsungcloudsolution.net
 prderrordumphsm.samsungcloudsolution.com
 openapi.samsung.com
-osb-apps-v2.samsungqbe.com
 osb-krsvc.samsungqbe.com
 osb-eusvc.samsungqbe.com
 osb.samsungqbe.com
